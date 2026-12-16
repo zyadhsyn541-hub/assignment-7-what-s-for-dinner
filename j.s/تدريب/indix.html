@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link rel="stylesheet" href="./css/media.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ًWhat For Dinner</title>
+
+   
+
+      <link rel="stylesheet" href="./css/all.min.css">  
+ <link rel="stylesheet" href="./css/ziad.css">
+<link rel="stylesheet" href="./css/media.css">
+</head>
+
+
+<body>
+
+
+
+  <main class="recipe-card">
+    <!-- Left Column: Image & Time Stats -->
+    <div class="card-left">
+      <div class="rating-badge">
+        <i class="fa-solid fa-star"></i>
+        <span id="recipe-rating">4.8</span>
+        <span class="reviews" id="recipe-reviews">(234 reviews)</span>
+      </div>
+
+      <img id="recipe-img" src="" alt="Recipe Image" class="recipe-image" />
+
+      <div class="stats-bar">
+        <div class="stat-item">
+          <i class="fa-solid fa-clock icon-orange"></i>
+          <span class="stat-label">Prep Time</span>
+          <strong class="stat-value" id="prep-time">15 min</strong>
+        </div>
+        <div class="stat-item">
+          <i class="fa-solid fa-fire-burner icon-red"></i>
+          <span class="stat-label">Cook Time</span>
+          <strong class="stat-value" id="cook-time">20 min</strong>
+        </div>
+        <div class="stat-item">
+          <i class="fa-solid fa-users icon-blue"></i>
+          <span class="stat-label">Servings</span>
+          <strong class="stat-value" id="servings">4 people</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Details, Tabs & Action Button -->
+    <div class="card-right">
+      <div class="top-row">
+        <div class="tags">
+          <span class="tag tag-green" id="tag-difficulty">Easy</span>
+          <span class="tag tag-blue" id="tag-cuisine">Italian</span>
+        </div>
+        <div class="action-icons">
+          <button class="icon-btn" id="bookmark-btn" title="Save Recipe">
+            <i class="fa-solid fa-bookmark"></i>
+          </button>
+          <button class="icon-btn" id="share-btn" title="Share Recipe">
+            <i class="fa-solid fa-share-nodes"></i>
+          </button>
+        </div>
+      </div>
+
+      <h1 class="recipe-title" id="recipe-title">Creamy Spaghetti Carbonara</h1>
+      <p class="recipe-desc" id="recipe-desc">A classic Italian pasta dish with eggs, cheese, and pancetta</p>
+
+      <!-- Tabs Navigation -->
+      <div class="tabs-nav">
+        <button class="tab-btn active" data-tab="ingredients">
+          <i class="fa-solid fa-list-ul"></i> Ingredients
+        </button>
+        <button class="tab-btn" data-tab="instructions">
+          <i class="fa-solid fa-book-open"></i> Instructions
+        </button>
+        <button class="tab-btn" data-tab="nutrition">
+          <i class="fa-solid fa-chart-pie"></i> Nutrition
+        </button>
+        <button class="tab-btn" data-tab="tips">
+          <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+        </button>
+      </div>
+
+      <!-- Dynamic Tab Content Box -->
+      <div class="tab-content-box" id="tab-content">
+        <!-- Content injected via JS -->
+      </div>
+
+      <!-- Footer Button -->
+      <div class="card-footer">
+        <button class="try-btn" id="try-another-btn">
+          <i class="fa-solid fa-rotate"></i> Try Another Recipe
+        </button>
+      </div>
+    </div>
+  </main>
+
+  
+
+
+
+
+    <script src="./j.s/maim.js"></script>
+
+</body>
+
+</html>
